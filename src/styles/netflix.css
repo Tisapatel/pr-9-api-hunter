@@ -1,0 +1,14 @@
+body {
+  background: #141414;
+  color: white;
+}
+
+.netflix-card {
+  background: #222;
+  border: none;
+  transition: transform 0.3s;
+}
+
+.netflix-card:hover {
+  transform: scale(1.05);
+}
